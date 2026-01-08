@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Business</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Business</h1>
+    <p>Quality Service You Can Trust</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="home">
+    <h2>Welcome to Our Business</h2>
+    <p>We provide the best services for our customers.</p>
+</section>
+
+<section class="about">
+    <h2>About Us</h2>
+    <p>We are a trusted business with years of experience.</p>
+</section>
+
+<section class="services">
+    <h2>Our Services</h2>
+    <ul>
+        <li>Service One</li>
+        <li>Service Two</li>
+        <li>Service Three</li>
+    </ul>
+</section>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>📞 Phone: 9876543210</p>
+    <p>📧 Email: info@mybusiness.com</p>
+</section>
+
+<footer>
+    <p>© 2026 My Business. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
